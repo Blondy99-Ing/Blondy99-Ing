@@ -11,13 +11,14 @@
 
 ## 📂 Projets
 
-- **EduPlan:** Développé en tant que dépôt privé. Documentation interne non accessible publiquement.
-- **FLEETRA:** Expérience professionnelle détenue par l'employeur, non partagée publiquement.
+- **[EduPlan — Étude de cas technique](https://github.com/Blondy99-Ing/Portofolio/blob/main/projects/eduplan.md)** : plateforme SaaS de planification académique (Django, PostgreSQL, OR-Tools, Next.js). Dépôt source privé, projet en cours de développement.
+- **[FLEETRA — Étude de cas professionnelle](https://github.com/Blondy99-Ing/Portofolio/blob/main/projects/fleetra.md)** : suivi de flotte et intégrations métier. Code propriétaire non partagé.
 - **Recherche:** Données et analyses publiées uniquement dans la mesure autorisée.
 
 ## 🔗 Liens
 
-- Portfolio: [github.com/Blondy99-Ing/Portofolio](https://github.com/Blondy99-Ing/Portofolio)
+- [Portfolio et études de cas](https://github.com/Blondy99-Ing/Portofolio)
+- [Toutes les études de cas publiques](https://github.com/Blondy99-Ing/Portofolio/tree/main/projects)
 
 ---
 
