@@ -20,7 +20,11 @@ C'est encore un projet en développement, avec des fonctionnalités qui restent 
 
 ### [FLEETRA — Suivi et gestion de flotte](https://github.com/Blondy99-Ing/Portofolio/blob/main/projects/fleetra.md)
 
-Dans mon parcours professionnel, j'ai également travaillé sur **FLEETRA**, une plateforme de gestion de flotte et de suivi GPS. Ce type de produit m'a confronté à des besoins concrets : gérer plusieurs partenaires, organiser les accès, intégrer des services externes et faire évoluer les fonctionnalités sans perdre de vue les utilisateurs.
+Chez Proxym, j'ai pris en charge **l'ensemble de la gestion des partenaires, côté frontend comme côté backend**. Cela comprend notamment la création et la configuration de leurs espaces, l'organisation des comptes et des accès, ainsi que les fonctionnalités de leur portail.
+
+J'ai aussi développé **les fonctionnalités backend utilisées par l'application mobile et par les utilisateurs particuliers**. Ce travail m'a demandé de penser aux échanges entre différentes interfaces, à la séparation des données et à la cohérence des règles métier.
+
+Ce que j'apprécie dans cette expérience, c'est d'avoir pu suivre des fonctionnalités complètes, depuis le besoin jusqu'à leur mise en œuvre.
 
 C'est un projet d'équipe et son code appartient à l'entreprise. Je partage donc une présentation de l'expérience, pas le dépôt privé.
 
