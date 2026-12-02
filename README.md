@@ -10,13 +10,15 @@ Je travaille aussi bien sur le backend que sur les interfaces, avec un intérêt
 
 ## Quelques projets sur lesquels je travaille
 
-### [EduPlan — Simplifier la planification des cours](https://github.com/Blondy99-Ing/Portofolio/blob/main/projects/eduplan.md)
+### [EduPlan — Construire une plateforme de gestion des établissements](https://github.com/Blondy99-Ing/Portofolio/blob/main/projects/eduplan.md)
 
-Ce projet est né d'un constat simple : construire les emplois du temps d'un établissement devient vite compliqué lorsqu'il faut tenir compte des enseignants, des salles, des groupes, des disponibilités et des volumes horaires.
+Je suis parti d'un problème très concret : préparer les emplois du temps prend beaucoup de temps, surtout quand les disponibilités des enseignants, les salles et les heures de cours changent souvent.
 
-J'ai commencé à développer **EduPlan** pour automatiser une partie de ce travail, sans retirer aux responsables la possibilité de vérifier et de modifier les propositions. Le projet m'amène à travailler sur une architecture SaaS multi-établissements, une API Django et un solveur basé sur **OR-Tools**. Le frontend utilise **Next.js**.
+Avec **EduPlan**, je veux aller plus loin qu'un simple planning. Mon objectif est de relier progressivement la gestion des enseignants et des étudiants, les emplois du temps, les présences, le contrôle des cours effectivement assurés, la rémunération des enseignants et le suivi financier.
 
-C'est encore un projet en développement, avec des fonctionnalités qui restent à connecter ou à améliorer.
+Je développe d'abord le cœur de la planification avec **Django, PostgreSQL, Next.js et OR-Tools**. **L'Institut Universitaire Marie-Albert est l'établissement pilote prévu** pour tester les premiers parcours avec des utilisateurs, recueillir leurs remarques et améliorer la plateforme avant de l'étendre à d'autres établissements.
+
+Le projet est encore en développement : la planification est la première étape, les autres modules font partie de la vision à construire.
 
 ### [FLEETRA — Suivi et gestion de flotte](https://github.com/Blondy99-Ing/Portofolio/blob/main/projects/fleetra.md)
 
