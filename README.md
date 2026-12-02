@@ -1,25 +1,30 @@
-# BIKA SAM Patrick Blondy — Ingénieur logiciel Full Stack, Douala, Cameroun
+# BIKA SAM Patrick Blondy
+**Software Engineer · Backend & Full Stack · Douala, Cameroon**
 
-> Ingénieur logiciel Full Stack spécialisé dans le développement d'applications web et de services.
+Je conçois des applications métier, des API et des plateformes SaaS : de la modélisation des données aux règles métier, aux intégrations externes et aux interfaces web.
 
-## 🛠 Expertise Technique
+**Stack principale :** `Python` `Django` `PHP` `Laravel` `TypeScript` `NestJS` `Next.js` `React` `PostgreSQL` `Redis`
 
-- **Backend:** Python/Django, PHP/Laravel, TypeScript/NestJS
-- **Frontend:** Next.js/React
-- **Bases de données & Cache:** PostgreSQL, Redis
-- **Architecture:** Multi-tenant SaaS, API REST, intégration de services
+**Domaines :** architecture multi-tenant · API REST · authentification et autorisations · automatisation de processus · systèmes de planification · intégrations de services.
 
-## 📂 Projets
+## Projets sélectionnés
 
-- **[EduPlan — Étude de cas technique](https://github.com/Blondy99-Ing/Portofolio/blob/main/projects/eduplan.md)** : plateforme SaaS de planification académique (Django, PostgreSQL, OR-Tools, Next.js). Dépôt source privé, projet en cours de développement.
-- **[FLEETRA — Étude de cas professionnelle](https://github.com/Blondy99-Ing/Portofolio/blob/main/projects/fleetra.md)** : suivi de flotte et intégrations métier. Code propriétaire non partagé.
-- **Recherche:** Données et analyses publiées uniquement dans la mesure autorisée.
+| Projet | Problème résolu et compétences illustrées | Accès |
+|---|---|---|
+| **EduPlan — Planification académique SaaS** | Conception d'une API Django multi-tenant, solveur d'emplois du temps OR-Tools CP-SAT, circuits de validation, frontend Next.js. Projet **en développement** ; certaines interfaces restent simulées. | [Étude de cas publique](https://github.com/Blondy99-Ing/Portofolio/blob/main/projects/eduplan.md) |
+| **FLEETRA — Gestion de flotte GPS** | Expérience professionnelle sur une plateforme de flotte : intégrations GPS, API, gestion des partenaires et des opérations métier. Produit collectif : les technologies du système ne représentent pas nécessairement mes seules contributions. | [Étude de cas non confidentielle](https://github.com/Blondy99-Ing/Portofolio/blob/main/projects/fleetra.md) |
 
-## 🔗 Liens
+## Ce que j'apporte
+
+- **Backend & architecture :** services métier, conception de modèles de données et séparation des responsabilités.
+- **Applications full-stack :** coordination entre API, frontend, données et règles métier.
+- **Problèmes complexes :** isolation des établissements ou partenaires, gestion des permissions, optimisation de plannings et intégration d'API tierces.
+- **Qualité :** documentation des décisions techniques, tests métier et amélioration de la maintenabilité.
+
+## Découvrir mon travail
 
 - [Portfolio et études de cas](https://github.com/Blondy99-Ing/Portofolio)
-- [Toutes les études de cas publiques](https://github.com/Blondy99-Ing/Portofolio/tree/main/projects)
+- [Architecture et limites actuelles d'EduPlan](https://github.com/Blondy99-Ing/Portofolio/blob/main/projects/eduplan.md)
+- [Étude de cas FLEETRA](https://github.com/Blondy99-Ing/Portofolio/blob/main/projects/fleetra.md)
 
----
-
-*Ces informations sont fournies à titre informatif uniquement. Aucune affirmation de résultats de production vérifiés ou de métriques non étayées n'est faite. Les codes, données, adresses e-mail et numéros de téléphone confidentiels ne sont pas exposés ici.*
+**Note :** les dépôts professionnels privés restent confidentiels. Les études de cas distinguent les composants d'un produit, les contributions individuelles et les fonctionnalités encore en développement.
