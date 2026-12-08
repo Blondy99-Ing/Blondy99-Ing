@@ -1,39 +1,52 @@
-# Salut, moi c'est Patrick 👋
+# Patrick Blondy BIKA SAM
 
-Je suis **Patrick Blondy BIKA SAM**, ingénieur logiciel basé à Douala, au Cameroun.
+**Software Engineer | Full Stack & Backend | SaaS · Multi-tenant · Real-time systems**
 
-J'aime développer des outils qui répondent à de vrais problèmes. Quand je vois une équipe passer des heures sur Excel, refaire les mêmes tâches ou jongler entre plusieurs applications pour suivre son activité, je me demande souvent comment on pourrait lui simplifier la vie avec un logiciel bien pensé.
+Douala, Cameroun · [Portfolio & études de cas](https://github.com/Blondy99-Ing/Portofolio)
 
-C'est ce qui m'intéresse le plus dans mon métier : comprendre comment les gens travaillent, trouver une solution qui tient la route, puis la construire.
+## À propos / About me
 
-Je travaille aussi bien sur le backend que sur les interfaces, avec un intérêt particulier pour l'architecture des applications, les bases de données, les API et la gestion des droits d'accès. Au quotidien, j'utilise notamment **Django, Laravel, NestJS, Next.js, PostgreSQL et Redis**. Je ne suis pas attaché à une technologie pour elle-même : j'essaie surtout de choisir celle qui convient au problème.
+Ingénieur logiciel, je conçois des applications métiers qui simplifient les opérations des entreprises, de l'analyse du besoin à la mise en production. Mes domaines de prédilection sont les architectures SaaS, les API, les bases de données, la sécurité applicative et les systèmes temps réel.
 
-## Quelques projets sur lesquels je travaille
+Software engineer focused on business applications, backend architecture, multi-tenant SaaS and real-time systems. I enjoy turning operational challenges into maintainable software.
 
-### [EduPlan — Construire une plateforme de gestion des établissements](https://github.com/Blondy99-Ing/Portofolio/blob/main/projects/eduplan.md)
+## Réalisations principales / Featured work
 
-Je suis parti d'un problème très concret : préparer les emplois du temps prend beaucoup de temps, surtout quand les disponibilités des enseignants, les salles et les heures de cours changent souvent.
+| Projet | Contribution et enjeux | Technologies |
+|---|---|---|
+| [FLEETRA](https://github.com/Blondy99-Ing/Portofolio/blob/main/projects/fleetra.md) | Projet d'équipe chez Proxym : gestion des partenaires frontend/backend, services backend pour le mobile et les particuliers, isolation des données et intégration métier. Code propriétaire. | NestJS, Next.js, PostgreSQL, Redis |
+| [EduPlan](https://github.com/Blondy99-Ing/Portofolio/blob/main/projects/eduplan.md) | SaaS de gestion universitaire en développement : planification sous contraintes, gestion des ressources et des disponibilités. Pilote prévu à Marie-Albert. | Django, Next.js, PostgreSQL, OR-Tools |
+| [PartenaireTrackingWeb](https://github.com/Blondy99-Ing/PartenaireTrackingWeb) | Portail de gestion de flotte et leasing, intégration du recouvrement et automatisation des règles métier. | Laravel, MySQL, Redis |
+| [ProxymTrackingWeb](https://github.com/Blondy99-Ing/ProxymTrackingWeb) | Back-office de supervision et gestion opérationnelle de flotte. | Laravel, JavaScript |
+| [WebhookTempsReelTracking](https://github.com/Blondy99-Ing/WebhookTempsReelTracking) | Collecte incrémentale et transmission d'événements GPS, reprise sur erreur. | Node.js, MySQL |
+| Recherche M2 | Prédiction de la durée de vie des batteries LiFePO4 : préparation de données longitudinales et expérimentation en apprentissage automatique. Travail en cours. | Python, Data Science |
 
-Avec **EduPlan**, je veux aller plus loin qu'un simple planning. Mon objectif est de relier progressivement la gestion des enseignants et des étudiants, les emplois du temps, les présences, le contrôle des cours effectivement assurés, la rémunération des enseignants et le suivi financier.
+## Collaborations
 
-Je développe d'abord le cœur de la planification avec **Django, PostgreSQL, Next.js et OR-Tools**. **L'Institut Universitaire Marie-Albert est l'établissement pilote prévu** pour tester les premiers parcours avec des utilisateurs, recueillir leurs remarques et améliorer la plateforme avant de l'étendre à d'autres établissements.
+- [TrackingBackend](https://github.com/agodwin12/TrackingBackend) — dépôt collaboratif.
+- [recouvrement](https://github.com/Proxymobility01/recouvrement) — participation à la conception et à l'intégration du service, développé par une autre équipe.
+- [proxym_finance](https://github.com/Proxymobility01/proxym_finance) et [Proxym_mobility_update](https://github.com/Proxymobility01/Proxym_mobility_update) — dépôts auxquels je dispose d'un accès collaborateur.
 
-Le projet est encore en développement : la planification est la première étape, les autres modules font partie de la vision à construire.
+Les droits de collaboration ne constituent pas une revendication de paternité du code. Les projets professionnels restent soumis aux règles de confidentialité de l'entreprise.
 
-### [FLEETRA — Suivi et gestion de flotte](https://github.com/Blondy99-Ing/Portofolio/blob/main/projects/fleetra.md)
+## Compétences / Technical toolkit
 
-Chez Proxym, j'ai pris en charge **l'ensemble de la gestion des partenaires, côté frontend comme côté backend**. Cela comprend notamment la création et la configuration de leurs espaces, l'organisation des comptes et des accès, ainsi que les fonctionnalités de leur portail.
+| Domaine | Technologies |
+|---|---|
+| Backend | Node.js, NestJS, Django, Laravel, API REST |
+| Frontend | React, Next.js, TypeScript, JavaScript |
+| Data | PostgreSQL, MySQL, Redis, Python |
+| Architecture | Multi-tenant SaaS, RBAC, OIDC, WebSocket, SSE |
+| Infrastructure | Docker, Linux, Cloudflare, Neon |
+| Optimisation | OR-Tools, CP-SAT |
 
-J'ai aussi développé **les fonctionnalités backend utilisées par l'application mobile et par les utilisateurs particuliers**. Ce travail m'a demandé de penser aux échanges entre différentes interfaces, à la séparation des données et à la cohérence des règles métier.
+## Formation / Education
 
-Ce que j'apprécie dans cette expérience, c'est d'avoir pu suivre des fonctionnalités complètes, depuis le besoin jusqu'à leur mise en œuvre.
+- Diplôme d'ingénieur de conception — ENSPD, Douala (2024)
+- Master 2 Recherche en Sciences des données et Intelligence artificielle — en cours
 
-C'est un projet d'équipe et son code appartient à l'entreprise. Je partage donc une présentation de l'expérience, pas le dépôt privé.
+## Découvrir mon travail / Explore my work
 
-## Ce que j'aime dans le développement
+[Portfolio et études de cas →](https://github.com/Blondy99-Ing/Portofolio)
 
-J'apprécie particulièrement le moment où un besoin métier un peu flou devient une solution claire : un bon modèle de données, des règles cohérentes, une API facile à faire évoluer et une interface que les utilisateurs comprennent.
-
-J'essaie de progresser à chaque projet, notamment sur les tests, la sécurité et la maintenabilité. Il reste toujours des choses à améliorer, et c'est aussi ce qui rend ce métier intéressant.
-
-Si tu veux découvrir plus en détail ce que je construis, tu peux parcourir **[mon portfolio et mes études de cas](https://github.com/Blondy99-Ing/Portofolio)**.
+[Mes dépôts GitHub →](https://github.com/Blondy99-Ing?tab=repositories)
