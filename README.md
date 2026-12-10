@@ -27,8 +27,6 @@ Software engineer focused on business applications, backend architecture, multi-
 - [recouvrement](https://github.com/Proxymobility01/recouvrement) — participation à la conception et à l'intégration du service, développé par une autre équipe.
 - [proxym_finance](https://github.com/Proxymobility01/proxym_finance) et [Proxym_mobility_update](https://github.com/Proxymobility01/Proxym_mobility_update) — dépôts auxquels je dispose d'un accès collaborateur.
 
-Les droits de collaboration ne constituent pas une revendication de paternité du code. Les projets professionnels restent soumis aux règles de confidentialité de l'entreprise.
-
 ## Compétences / Technical toolkit
 
 | Domaine | Technologies |
