@@ -1,6 +1,6 @@
 # Patrick Blondy BIKA SAM
 
-**Software Engineer | Full Stack & Backend | SaaS · Multi-tenant · Real-time systems**
+**Software Engineer | Full Stack & Backend | Technical Project Coordination | SaaS · Real-time systems**
 
 Douala, Cameroun · [Portfolio & études de cas](https://github.com/Blondy99-Ing/Portofolio)
 
@@ -14,7 +14,7 @@ Software engineer focused on business applications, backend architecture, multi-
 
 | Projet | Contribution et enjeux | Technologies |
 |---|---|---|
-| [FLEETRA](https://github.com/Blondy99-Ing/Portofolio/blob/main/projects/fleetra.md) | Projet d'équipe chez Proxym : gestion des partenaires frontend/backend, services backend pour le mobile et les particuliers, isolation des données et intégration métier. Code propriétaire. | NestJS, Next.js, PostgreSQL, Redis |
+| [FLEETRA](https://github.com/Blondy99-Ing/Portofolio/blob/main/projects/fleetra.md) | Responsable du développement chez Proxym : SaaS multi-tenant en production, provisionnement automatisé, traitement GPS temps réel, moteurs de règles et d'alertes, intégration du recouvrement. Code propriétaire. | NestJS, Next.js, PostgreSQL, Redis |
 | [EduPlan](https://github.com/Blondy99-Ing/Portofolio/blob/main/projects/eduplan.md) | SaaS de gestion universitaire en développement : planification sous contraintes, gestion des ressources et des disponibilités. Pilote prévu à Marie-Albert. | Django, Next.js, PostgreSQL, OR-Tools |
 | [PartenaireTrackingWeb](https://github.com/Blondy99-Ing/PartenaireTrackingWeb) | Portail de gestion de flotte et leasing, intégration du recouvrement et automatisation des règles métier. | Laravel, MySQL, Redis |
 | [ProxymTrackingWeb](https://github.com/Blondy99-Ing/ProxymTrackingWeb) | Back-office de supervision et gestion opérationnelle de flotte. | Laravel, JavaScript |
@@ -37,7 +37,7 @@ Les droits de collaboration ne constituent pas une revendication de paternité d
 | Frontend | React, Next.js, TypeScript, JavaScript |
 | Data | PostgreSQL, MySQL, Redis, Python |
 | Architecture | Multi-tenant SaaS, RBAC, OIDC, WebSocket, SSE |
-| Infrastructure | Docker, Linux, Cloudflare, Neon |
+| Infrastructure | Docker, Linux, PM2, scripts de déploiement, sauvegardes externalisées, Cloudflare, Neon |
 | Optimisation | OR-Tools, CP-SAT |
 
 ## Formation / Education
